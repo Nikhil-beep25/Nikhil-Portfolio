@@ -9,8 +9,8 @@ interface SEOProps {
 }
 
 export default function SEO({
-  title = "Nikhil Bhadauriya | Python Full Stack Developer",
-  description = "Python Full Stack Developer specializing in React, Node.js, Django, FastAPI, PostgreSQL, MERN Stack, SaaS Development and Modern Web Applications.",
+  title = "Nikhil Bhadauriya | Full Stack Developer",
+  description = "Full Stack Developer specializing in Python, JavaScript, TypeScript, React.js, Next.js, Node.js, Express.js, PostgreSQL, MongoDB, Prisma ORM, Google Gemini AI, and Docker.",
   image = "/favicon.svg",
   url = "https://nikhilbhadauriya-portfolio.vercel.app",
 }: SEOProps) {
@@ -69,30 +69,31 @@ export default function SEO({
       "@context": "https://schema.org",
       "@type": "Person",
       "name": "Nikhil Bhadauriya",
-      "jobTitle": "Python Full-Stack Developer & SaaS Builder",
+      "jobTitle": "Full Stack Developer & AI Builder",
       "url": url,
       "sameAs": [
         "https://github.com/Nikhil-beep25",
-        "https://www.linkedin.com/in/nikhil-bhadauriya-308414321",
+        "https://www.linkedin.com/in/nikhilbhadauriya",
         INSTAGRAM_URL,
         "https://www.youtube.com/@ItsNikhilTech"
       ],
       "description": description,
       "knowsAbout": [
         "Python",
-        "Django",
-        "FastAPI",
-        "Flask",
-        "React",
+        "JavaScript",
         "TypeScript",
+        "React.js",
         "Next.js",
+        "Vite",
         "Node.js",
         "Express.js",
+        "Flask",
         "PostgreSQL",
         "MongoDB",
+        "Prisma ORM",
+        "Google Gemini AI",
         "Docker",
-        "DevOps",
-        "SaaS Development"
+        "Tailwind CSS"
       ]
     };
 

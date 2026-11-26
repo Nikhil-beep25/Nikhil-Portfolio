@@ -88,23 +88,23 @@ export const PORTFOLIO_DATA = {
     lastName: "Bhadauriya",
     tagline: "TECH BUILDER × AI ENTHUSIAST × CONTENT CREATOR",
     bubbleQuote: "Exploring Ideas. Building Impact. One Block at a Time.",
-    bioShort: "Specializing in modern full-stack TypeScript, scalable React interfaces, event-driven Node.js microservices, Python backend architectures, and normalized relational databases.",
-    bioLong: "Whether architecting database schemas for institutional management platforms like VidyaSanchar ERP, delivering the production-grade CarVerse car rental platform, or contributing during my apprenticeships at DUCAT India and S O Infotech, I focus on clean code, type safety, and real-world impact.",
+    bioShort: "Full Stack Developer with hands-on experience building web applications using Python, JavaScript, TypeScript, React.js, Next.js, Node.js, Express.js, and REST APIs.",
+    bioLong: "Experienced in full-stack development, AI API integration, database-driven applications, and responsive UI across e-commerce, automotive rental, civic-tech, and School ERP domains — from CarVerse, NagrikSetu, and VidyaSanchar ERP to training at Ducat India and SO Infotech (P) Ltd. Proficient in Agile workflows, Git, and deploying production apps on Vercel and Render. Open to relocation.",
     email: "nikhilbhadauriya2500@gmail.com",
     whatsapp: "+91 80773 13959",
     whatsappUrl: "https://wa.me/918077313959",
-    location: "Noida, Uttar Pradesh, India",
+    location: "Agra, Uttar Pradesh, India",
     resumeUrl: "/resume/Nikhil_Bhadauriya_Resume.pdf",
     avatarImage: "/images/profile.jpg",
     avatarFallback: "/images/Nikhil Bhadauriya.png",
-    currentFocus: "VidyaSanchar ERP & AI Systems",
-    learningFocus: "AI Agents & Vector Search",
-    recentActivity: "React & TypeScript Blueprints",
+    currentFocus: "NagrikSetu AI & VidyaSanchar ERP",
+    learningFocus: "AI Agents, Gemini AI & Vector Search",
+    recentActivity: "React, TypeScript & Agentic Workflows",
     statusBadge: "Active Tech Builder"
   },
 
   interests: [
-    { title: "Artificial Intelligence", desc: "LLMs, Vector Search, AI agents & prompt flows", icon: "🧠" },
+    { title: "Artificial Intelligence", desc: "LLMs, Gemini AI, agentic workflows & prompt engineering", icon: "🧠" },
     { title: "Automation", desc: "Background pipelines, workflow tooling & scripts", icon: "⚙️" },
     { title: "Civic Technology", desc: "Digital public goods & citizen-first platforms", icon: "🏛️" },
     { title: "Hackathons", desc: "Rapid prototyping & competitive problem solving", icon: "🏆" },
@@ -116,19 +116,19 @@ export const PORTFOLIO_DATA = {
     {
       id: "nagrik-setu",
       title: "NagrikSetu",
-      tagline: "Civic Services & Citizen Tech Gateway",
-      desc: "An innovative civic technology platform designed to bridge the gap between citizens and local governance services with transparent workflows, accessible citizen dashboards, and complaint escalation pathways.",
-      longDesc: "NagrikSetu empowers local communities with digital service accessibility, streamlined grievance reporting, and transparency metrics. Built with modular full-stack architecture, secure role boundaries, and citizen-friendly interfaces.",
+      tagline: "AI Citizen Grievance Triage & Service Navigator",
+      desc: "An AI-powered civic-tech platform built with React 18, Vite, Node.js, Express.js, and Google Gemini AI (with deterministic local NLP fallback) to translate English, Hindi, and Hinglish complaints into formal grievance letters.",
+      longDesc: "Developed location-aware authority routing (e.g., Nagar Nigam, Jal Nigam, PWD, MCD), emergency 112/1912 interception, state-specific government service checklists, and automated test verification (12/12 passing).",
       icon: "beacon",
-      tech: ["React", "TypeScript", "Node.js", "Express", "PostgreSQL", "Tailwind CSS"],
-      categories: ["Full Stack", "Civic Tech"],
-      github: "https://github.com/Nikhil-beep25",
+      tech: ["React 18", "Vite", "Node.js", "Express.js", "Google Gemini AI", "Tailwind CSS"],
+      categories: ["Full Stack", "Civic Tech", "AI"],
+      github: "https://github.com/Nikhil-beep25/NagrikSetu",
       demo: "https://nagriksetuai.vercel.app/",
       features: [
-        "Citizen Grievance Portal",
-        "Public Service Verification",
-        "Status Tracking Ledger",
-        "Community Outreach Feeds"
+        "English, Hindi & Hinglish Grievance Translation",
+        "Google Gemini AI + Local NLP Fallback",
+        "Location-Aware Authority Routing & 112/1912 Interception",
+        "Automated Test Verification (12/12 Passing)"
       ],
       status: "Featured Civic Innovation",
       isFlagship: true,
@@ -137,40 +137,40 @@ export const PORTFOLIO_DATA = {
     {
       id: "vidyasanchar",
       title: "VidyaSanchar ERP",
-      tagline: "School Management ERP Prototype",
-      desc: "VidyaSanchar is a full-stack educational management portal simulating institutional automation with role-based access control, attendance logging, student dashboards, and a fee ledger — built with React, Node.js, PostgreSQL, and Prisma.",
-      longDesc: "Engineered database schemas for institutional management platforms, with normalized 3NF data models, compound query indexing, transaction rollback safety, and modular role-based views for administrators, teachers, and students.",
+      tagline: "Student Management System ERP",
+      desc: "A full-stack School ERP architected with React, TypeScript, Tailwind CSS, Node.js, Express.js, Prisma ORM, and PostgreSQL featuring JWT-based role access for Admin, Teacher, Student, and Parent portals.",
+      longDesc: "Implemented student and teacher management, attendance tracking, fee collection, exams and mark sheets, and analytics dashboards — containerized with Docker and deployed across Vercel and Render.",
       icon: "enchanted_book",
-      tech: ["React", "Node.js", "PostgreSQL", "Prisma ORM", "Express", "Docker"],
+      tech: ["React", "TypeScript", "Tailwind CSS", "Node.js", "Express.js", "Prisma ORM", "PostgreSQL", "Docker"],
       categories: ["Full Stack", "SaaS"],
-      github: "https://github.com/Nikhil-beep25/Nikhil-Portfolio",
+      github: "https://github.com/Nikhil-beep25/VidyaSanchar",
       demo: "https://vidya-sanchar.vercel.app/",
       features: [
-        "Role-Based Dashboards (Admin, Staff, Student)",
-        "Attendance Logging & Records",
-        "Fee Ledger & Payment Receipt Prototype",
-        "PostgreSQL 3NF Normalized Schema"
+        "Admin, Teacher, Student & Parent Portals",
+        "Attendance Tracking & Fee Collection",
+        "Exams, Mark Sheets & Analytics Dashboards",
+        "Dockerized Across Vercel & Render"
       ],
-      status: "Active Prototype",
+      status: "Production Live",
       isFlagship: false,
       rarity: "epic"
     },
     {
       id: "carverse",
       title: "CarVerse",
-      tagline: "Car Rental Management Platform",
-      desc: "A full-stack car rental management system built with the MERN stack. Features vehicle fleet management, dynamic customer booking engine, JWT authentication, role-based admin dashboard, Razorpay payment workflow, and MongoDB Atlas database.",
-      longDesc: "Production-ready vehicle reservation engine featuring catalog filtering by vehicle class, availability date intervals, secure payment verification, and admin telemetry for fleet allocation and revenue analytics.",
+      tagline: "Car Rental Management System",
+      desc: "A full-stack car rental platform built with the MERN stack (MongoDB, Express.js, React.js, Node.js) featuring JWT authentication, vehicle search/filtering, wishlist management, rental booking history, and reviews.",
+      longDesc: "Engineered an admin dashboard for fleet, brand, category, booking, and payment management — deployed with a React + Vite frontend on Vercel and a Node.js/Express REST API backend on Render with MongoDB Atlas.",
       icon: "minecart",
-      tech: ["React", "Node.js", "Express", "MongoDB", "Tailwind CSS", "JWT", "Razorpay"],
+      tech: ["MongoDB", "Express.js", "React.js", "Node.js", "Vite", "JWT", "MongoDB Atlas"],
       categories: ["Full Stack", "Production"],
       github: "https://github.com/Nikhil-beep25/CarVerse",
       demo: "https://carverse-india.vercel.app/",
       features: [
-        "Fleet & Vehicle Catalog Filtering",
-        "Online Booking & Rental Engine",
-        "Admin Fleet & Booking Dashboard",
-        "JWT Auth & Role-Based Access Guards"
+        "Vehicle Search, Wishlist & Reviews",
+        "Rental Booking History & JWT Auth",
+        "Admin Fleet, Brand & Payment Dashboard",
+        "Vercel Frontend + Render API + MongoDB Atlas"
       ],
       status: "Production Ready",
       isFlagship: false,
@@ -201,52 +201,62 @@ export const PORTFOLIO_DATA = {
 
   skills: [
     // Languages
-    { id: "python", name: "Python", category: "LANGUAGES", level: 90, iconType: "python", minecraftItem: "Golden Apple", description: "Backend algorithms, REST services, and GenAI pipelines" },
+    { id: "python", name: "Python", category: "LANGUAGES", level: 90, iconType: "python", minecraftItem: "Golden Apple", description: "Full-stack backends, Flask services, and Generative AI integrations" },
     { id: "javascript", name: "JavaScript", category: "LANGUAGES", level: 92, iconType: "javascript", minecraftItem: "Redstone Dust", description: "ES6+, event loops, asynchronous programming & DOM APIs" },
     { id: "typescript", name: "TypeScript", category: "LANGUAGES", level: 88, iconType: "typescript", minecraftItem: "Diamond Sword", description: "Strong typing, strict interfaces, generics, and schema validation" },
     { id: "sql", name: "SQL", category: "LANGUAGES", level: 86, iconType: "sql", minecraftItem: "Iron Pickaxe", description: "Relational queries, index optimizations, joins & aggregations" },
+    { id: "html-css", name: "HTML / CSS", category: "LANGUAGES", level: 92, iconType: "html", minecraftItem: "Painting", description: "Semantic markup, responsive layouts, animations & accessibility" },
     { id: "cpp", name: "C / C++", category: "LANGUAGES", level: 80, iconType: "cpp", minecraftItem: "Bow", description: "Core CS, memory management & algorithmic foundations" },
 
     // Web Development
-    { id: "react", name: "React", category: "WEB DEVELOPMENT", level: 92, iconType: "react", minecraftItem: "Totem of Undying", description: "Component hierarchy, hooks, state management & reactive UI" },
-    { id: "nextjs", name: "Next.js", category: "WEB DEVELOPMENT", level: 84, iconType: "nextjs", minecraftItem: "Ender Pearl", description: "SSR, SSG, file-based routing & server actions" },
-    { id: "nodejs", name: "Node.js", category: "WEB DEVELOPMENT", level: 88, iconType: "nodejs", minecraftItem: "Brewing Stand", description: "REST microservices, Express middleware & runtime IO" },
-    { id: "express", name: "Express", category: "WEB DEVELOPMENT", level: 90, iconType: "express", minecraftItem: "Furnace", description: "API routing, JWT verification, rate limiting & error handling" },
+    { id: "react", name: "React", category: "WEB DEVELOPMENT", level: 92, iconType: "react", minecraftItem: "Totem of Undying", description: "React 18/19 component architecture, Hooks, Context API & state flows" },
+    { id: "nextjs", name: "Next.js", category: "WEB DEVELOPMENT", level: 84, iconType: "nextjs", minecraftItem: "Ender Pearl", description: "SSR, SSG, file-based routing & full-stack React workflows" },
+    { id: "vite", name: "Vite", category: "WEB DEVELOPMENT", level: 90, iconType: "vite", minecraftItem: "Redstone Dust", description: "Fast HMR bundling, environment proxying & optimized builds" },
+    { id: "tailwindcss", name: "Tailwind CSS", category: "WEB DEVELOPMENT", level: 95, iconType: "tailwind", minecraftItem: "Armor Stand", description: "Responsive UI/UX utility tokens & custom design systems" },
+    { id: "bootstrap", name: "Bootstrap", category: "WEB DEVELOPMENT", level: 85, iconType: "bootstrap", minecraftItem: "Shield", description: "Rapid responsive grid layouts and accessible UI components" },
+    { id: "nodejs", name: "Node.js", category: "WEB DEVELOPMENT", level: 88, iconType: "nodejs", minecraftItem: "Brewing Stand", description: "REST API backends, Express middleware & server runtime IO" },
+    { id: "express", name: "Express", category: "WEB DEVELOPMENT", level: 90, iconType: "express", minecraftItem: "Furnace", description: "REST API routing, JWT authentication, validation & error handling" },
+    { id: "flask", name: "Flask", category: "WEB DEVELOPMENT", level: 82, iconType: "flask", minecraftItem: "Brewing Stand", description: "Lightweight Python web services, REST endpoints & backend logic" },
+    { id: "jwt-auth", name: "JWT Auth", category: "WEB DEVELOPMENT", level: 88, iconType: "jwt", minecraftItem: "Enchanted Book", description: "Stateless token authentication & role-based portal access guards" },
     { id: "postgresql", name: "PostgreSQL", category: "WEB DEVELOPMENT", level: 88, iconType: "postgresql", minecraftItem: "Obsidian", description: "3NF relational modeling, transactions & ACID compliance" },
-    { id: "prisma", name: "Prisma ORM", category: "WEB DEVELOPMENT", level: 90, iconType: "prisma", minecraftItem: "Enchanted Book", description: "Type-safe database migrations & declarative modeling" },
-    { id: "mongodb", name: "MongoDB", category: "WEB DEVELOPMENT", level: 86, iconType: "mongodb", minecraftItem: "Emerald", description: "Document schemas, Atlas cloud clusters & aggregation pipelines" },
-    { id: "tailwindcss", name: "Tailwind CSS", category: "WEB DEVELOPMENT", level: 95, iconType: "tailwind", minecraftItem: "Armor Stand", description: "Responsive layouts, utility tokens & custom design systems" },
+    { id: "prisma", name: "Prisma ORM", category: "WEB DEVELOPMENT", level: 90, iconType: "prisma", minecraftItem: "Enchanted Book", description: "Type-safe database migrations & declarative schema modeling" },
+    { id: "mongodb", name: "MongoDB", category: "WEB DEVELOPMENT", level: 86, iconType: "mongodb", minecraftItem: "Emerald", description: "Document schemas, MongoDB Atlas clusters & aggregation pipelines" },
 
     // AI & Tools
-    { id: "gemini", name: "Gemini API", category: "AI & TOOLS", level: 86, iconType: "ai", minecraftItem: "Nether Star", description: "Multimodal LLM inference, structured output & reasoning" },
-    { id: "vector-search", name: "Vector Search", category: "AI & TOOLS", level: 80, iconType: "ai", minecraftItem: "Eye of Ender", description: "Vector embeddings, similarity matching & RAG retrieval" },
-    { id: "prompt-flow", name: "Prompt Flow", category: "AI & TOOLS", level: 85, iconType: "ai", minecraftItem: "Compass", description: "Context window optimization, chain-of-thought & guards" },
+    { id: "gemini-ai", name: "Google Gemini AI", category: "AI & TOOLS", level: 88, iconType: "ai", minecraftItem: "Nether Star", description: "Multilingual NLP triage, structured outputs & API integration" },
+    { id: "antigravity", name: "Google Antigravity", category: "AI & TOOLS", level: 90, iconType: "ai", minecraftItem: "Beacon", description: "Agentic software engineering, multi-step tooling & workflows" },
+    { id: "claude-code", name: "Claude Code", category: "AI & TOOLS", level: 88, iconType: "ai", minecraftItem: "Enchanted Book", description: "Agentic codebase refactoring, debugging & terminal workflows" },
+    { id: "openai-codex", name: "OpenAI Codex", category: "AI & TOOLS", level: 86, iconType: "ai", minecraftItem: "Command Block", description: "Automated code synthesis, test generation & review workflows" },
+    { id: "github-copilot", name: "GitHub Copilot", category: "AI & TOOLS", level: 88, iconType: "ai", minecraftItem: "Compass", description: "In-editor pair programming and rapid implementation acceleration" },
+    { id: "prompt-flow", name: "Prompt Engineering", category: "AI & TOOLS", level: 86, iconType: "ai", minecraftItem: "Compass", description: "Structured prompting, deterministic fallbacks & context guards" },
 
     // Developer Tools
-    { id: "git", name: "Git", category: "DEVELOPER TOOLS", level: 92, iconType: "git", minecraftItem: "Anvil", description: "Branching strategies, interactive rebasing & conflict resolution" },
-    { id: "github", name: "GitHub", category: "DEVELOPER TOOLS", level: 92, iconType: "github", minecraftItem: "Beacon", description: "Open source collaboration, PR reviews & CI/CD workflows" },
-    { id: "docker", name: "Docker", category: "DEVELOPER TOOLS", level: 82, iconType: "docker", minecraftItem: "Chest", description: "Containerized dev environments & lightweight deployments" },
+    { id: "git", name: "Git", category: "DEVELOPER TOOLS", level: 92, iconType: "git", minecraftItem: "Anvil", description: "Branching strategies, version control & conflict resolution" },
+    { id: "github", name: "GitHub", category: "DEVELOPER TOOLS", level: 92, iconType: "github", minecraftItem: "Beacon", description: "Open source collaboration, PR reviews & repository management" },
+    { id: "docker", name: "Docker", category: "DEVELOPER TOOLS", level: 84, iconType: "docker", minecraftItem: "Chest", description: "Containerized full-stack environments & reproducible builds" },
     { id: "vscode", name: "VS Code", category: "DEVELOPER TOOLS", level: 94, iconType: "vscode", minecraftItem: "Crafting Table", description: "Primary development workspace, debugging & extensions" },
-    { id: "figma", name: "Figma", category: "DEVELOPER TOOLS", level: 82, iconType: "figma", minecraftItem: "Painting", description: "UI wireframing, component mockups & pixel design" }
+    { id: "postman", name: "Postman", category: "DEVELOPER TOOLS", level: 88, iconType: "postman", minecraftItem: "Minecart", description: "REST API endpoint testing, auth verification & collections" },
+    { id: "vercel", name: "Vercel", category: "DEVELOPER TOOLS", level: 90, iconType: "vercel", minecraftItem: "Beacon", description: "Production frontend & serverless deployments with edge CDN" },
+    { id: "render", name: "Render", category: "DEVELOPER TOOLS", level: 86, iconType: "render", minecraftItem: "Furnace", description: "Managed Node.js/Express backend API hosting & cloud services" }
   ] as SkillItem[],
 
   // Crafting Recipes: Combinations of technologies that craft real projects or capabilities!
   craftingRecipes: [
     {
-      inputs: ["React", "TypeScript", "PostgreSQL"],
+      inputs: ["React", "Vite", "Google Gemini AI"],
       result: {
         title: "NagrikSetu",
-        type: "Civic Services Gateway",
-        desc: "Crafted a citizen-facing governance portal with transparent service workflows and PostgreSQL ledger!",
+        type: "AI Grievance Triage & Service Navigator",
+        desc: "Crafted an AI-powered civic-tech portal with multilingual complaint translation and authority routing!",
         icon: "beacon"
       }
     },
     {
-      inputs: ["React", "Node.js", "PostgreSQL"],
+      inputs: ["React", "TypeScript", "PostgreSQL"],
       result: {
         title: "VidyaSanchar ERP",
-        type: "School Management System",
-        desc: "Crafted an institutional ERP prototype with role-based access and Prisma database migrations!",
+        type: "Student Management System ERP",
+        desc: "Crafted a multi-portal School ERP with JWT role access, Prisma ORM, and Dockerized deployment!",
         icon: "enchanted_book"
       }
     },
@@ -254,18 +264,18 @@ export const PORTFOLIO_DATA = {
       inputs: ["React", "Node.js", "MongoDB"],
       result: {
         title: "CarVerse",
-        type: "Fleet Reservation System",
-        desc: "Crafted a full-stack car rental platform with JWT security and Razorpay payment engine!",
+        type: "Car Rental Management System",
+        desc: "Crafted a MERN car rental platform with JWT auth, admin fleet dashboard, and MongoDB Atlas!",
         icon: "minecart"
       }
     },
     {
-      inputs: ["Python", "Gemini API", "FastAPI"],
+      inputs: ["Python", "Google Gemini AI", "Prompt Engineering"],
       result: {
         title: "GenAI Intelligence Engine",
-        type: "AI Pipeline Capability",
-        desc: "Crafted an intelligent assistant capability with vector search and multimodal reasoning!",
-        icon: "nether_star"
+        type: "AI & Agentic Workflow Capability",
+        desc: "Crafted intelligent full-stack capabilities with Gemini AI, deterministic NLP fallbacks, and agentic tools!",
+        icon: "golden_apple"
       }
     },
     {
@@ -282,41 +292,41 @@ export const PORTFOLIO_DATA = {
   achievements: [
     {
       id: "adv-ducat",
-      title: "MERN Full Stack Apprenticeship",
+      title: "Software Trainee – MERN Full Stack",
       category: "Milestone",
-      issuer: "DUCAT India",
-      date: "Mar 2026 – Aug 2026",
-      badge: "⚡ APPRENTICESHIP COMPLETE",
+      issuer: "Ducat India",
+      date: "Mar 2026 – Sep 2026",
+      badge: "⚡ INTERNSHIP PROJECT TRAINING",
       icon: "diamond_sword",
-      description: "Completed an intensive engineering apprenticeship focused on modern MERN architecture, JWT security, and agile git workflows.",
-      skillsGained: ["MongoDB", "Express.js", "React.js", "Node.js", "JWT Auth", "REST APIs"],
-      verificationLink: "https://www.linkedin.com/in/nikhil-bhadauriya-308414321",
+      description: "Developed full-stack web applications using MongoDB, Express.js, React.js, and Node.js with authentication flows, React Hooks/Context API, and Git workflows.",
+      skillsGained: ["MongoDB", "Express.js", "React.js", "Node.js", "Context API", "REST APIs"],
+      verificationLink: "https://www.linkedin.com/in/nikhilbhadauriya",
       advancementType: "challenge"
     },
     {
       id: "adv-so-infotech",
-      title: "Full Stack Developer Trainee",
+      title: "Python Full Stack Trainee",
       category: "Milestone",
-      issuer: "S O Infotech (P) Ltd.",
+      issuer: "SO Infotech (P) Ltd.",
       date: "Dec 2025 – Jul 2026",
-      badge: "🏢 INDUSTRY EXPERIENCE",
+      badge: "🏢 INDUSTRY TRAINING",
       icon: "golden_apple",
-      description: "Engineered commercial platforms with Python, Generative AI capabilities, payment integrations, and PostgreSQL query optimization.",
-      skillsGained: ["Python", "Generative AI", "Payment Gateways", "PostgreSQL", "RESTful APIs"],
-      verificationLink: "https://www.linkedin.com/in/nikhil-bhadauriya-308414321",
+      description: "Completed project work on an E-commerce Website using Python Full Stack with Generative AI under the guidance of Technical Head Mr. Aditya.",
+      skillsGained: ["Python", "Full Stack", "Generative AI", "E-Commerce", "Team Collaboration"],
+      verificationLink: "https://www.linkedin.com/in/nikhilbhadauriya",
       advancementType: "challenge"
     },
     {
       id: "adv-dbrau",
       title: "Bachelor of Computer Applications (BCA)",
       category: "Education",
-      issuer: "Dr. Bhimrao Ambedkar University, Agra",
+      issuer: "Dr. Bhimrao Ambedkar University (DBRAU), Agra",
       date: "2024 – 2027",
-      badge: "🎓 HIGHER EDUCATION",
+      badge: "🎓 COMPUTER SCIENCE",
       icon: "beacon",
-      description: "Pursuing BCA with a focus on Data Structures, Algorithms, Object-Oriented Programming, DBMS, Operating Systems, and Computer Networks.",
+      description: "Pursuing BCA in Computer Science with a strong foundation in Data Structures, Algorithms, Object-Oriented Programming, DBMS, Operating Systems, and Computer Networks.",
       skillsGained: ["Data Structures", "Algorithms", "Relational DBMS", "Computer Networks", "Software Engineering"],
-      verificationLink: "https://www.linkedin.com/in/nikhil-bhadauriya-308414321",
+      verificationLink: "https://www.linkedin.com/in/nikhilbhadauriya",
       advancementType: "goal"
     }
   ] as Achievement[],
@@ -324,33 +334,31 @@ export const PORTFOLIO_DATA = {
   experience: [
     {
       id: "ducat",
-      period: "Mar 2026 – Aug 2026",
-      company: "DUCAT India",
-      role: "Apprenticeship — MERN Full Stack Development",
-      location: "Remote / Hybrid",
-      badge: "⚡ APPRENTICESHIP",
-      description: "Completed an intensive engineering apprenticeship focused on modern MERN architecture. Engineered reusable component systems, RESTful services, and production-grade state and authentication flows.",
+      period: "March 2026 – September 2026",
+      company: "Ducat India",
+      role: "Software Trainee – MERN Full Stack (Internship Project Training)",
+      location: "Remote",
+      badge: "⚡ INTERNSHIP TRAINING",
+      description: "Developed full-stack web applications using MongoDB, Express.js, React.js, and Node.js while building reusable components, REST APIs, and responsive interfaces.",
       bullets: [
-        "Developed production-ready full-stack applications using MongoDB, Express.js, React.js, and Node.js with responsive, accessible user interfaces.",
-        "Implemented secure JWT authentication flows, request validations, and global state management using React hooks and Context API.",
-        "Conducted end-to-end debugging workflows, API performance optimization, and collaborative Git version control in an agile team setup."
+        "Developed full-stack web applications using MongoDB, Express.js, React.js, and Node.js, building reusable components, REST APIs, and responsive interfaces while implementing debugging workflows and Git-based version control.",
+        "Implemented authentication flows, form validation, and state management using React Hooks and Context API, ensuring secure and maintainable application architecture across multiple project modules."
       ],
-      tech: ["MongoDB", "Express.js", "React.js", "Node.js", "JWT", "RESTful APIs", "Git", "Postman"]
+      tech: ["MongoDB", "Express.js", "React.js", "Node.js", "React Hooks", "Context API", "REST APIs", "Git"]
     },
     {
       id: "so-infotech",
-      period: "Dec 2025 – Jul 2026",
-      company: "S O Infotech (P) Ltd.",
-      role: "Full Stack Developer Trainee (Python & GenAI)",
-      location: "Noida, Uttar Pradesh, India",
-      badge: "🏢 INDUSTRY EXPERIENCE",
-      description: "Engineered full-stack web applications and integrated Generative AI capabilities into commercial platforms while collaborating in an agile team environment.",
+      period: "29 December 2025 – 5 July 2026",
+      company: "SO Infotech (P) Ltd.",
+      role: "Python Full Stack Trainee",
+      location: "Noida, India",
+      badge: "🏢 INDUSTRY TRAINING",
+      description: "Completed project work on an E-commerce Website using Python Full Stack with Generative AI during the training period.",
       bullets: [
-        "Engineered an E-commerce web platform using Python Full Stack architecture integrated with Generative AI features for intelligent user interactions.",
-        "Collaborated with senior engineers to design RESTful APIs, integrate secure third-party payment gateways, and optimize PostgreSQL queries for sub-second page performance.",
-        "Participated in cross-functional sprint planning, schema migrations, code reviews, and version-controlled Git deployments."
+        "Completed project work on an E-commerce Website using Python Full Stack with Generative AI during the training period.",
+        "Participated as an active team member under the guidance of Technical Head Mr. Aditya."
       ],
-      tech: ["Python", "Generative AI", "RESTful APIs", "Payment Gateways", "PostgreSQL", "SQL Optimization", "Git"]
+      tech: ["Python", "Full Stack", "Generative AI", "E-Commerce", "REST APIs", "Git"]
     }
   ] as ExperienceItem[],
 
@@ -359,7 +367,7 @@ export const PORTFOLIO_DATA = {
       id: "dbrau",
       period: "2024 – 2027",
       institution: "Dr. Bhimrao Ambedkar University (DBRAU)",
-      degree: "Bachelor of Computer Applications (BCA)",
+      degree: "Bachelor of Computer Applications (BCA), Computer Science",
       location: "Agra, Uttar Pradesh, India",
       description: "Building strong foundations in algorithms, data structures, relational schemas, operating systems, and computer network protocols.",
       courses: [
@@ -374,7 +382,7 @@ export const PORTFOLIO_DATA = {
 
   socials: [
     { platform: "GitHub", label: "GitHub", url: "https://github.com/Nikhil-beep25", handle: "@Nikhil-beep25", color: "#FFFFFF", minecraftBlock: "iron_block" },
-    { platform: "LinkedIn", label: "LinkedIn", url: "https://www.linkedin.com/in/nikhil-bhadauriya-308414321", handle: "nikhil-bhadauriya", color: "#0A66C2", minecraftBlock: "lapis_block" },
+    { platform: "LinkedIn", label: "LinkedIn", url: "https://www.linkedin.com/in/nikhilbhadauriya", handle: "nikhilbhadauriya", color: "#0A66C2", minecraftBlock: "lapis_block" },
     { platform: "Instagram", label: "Instagram", url: "https://www.instagram.com/itsnikhil_tech", handle: "@itsnikhil_tech", color: "#E1306C", minecraftBlock: "redstone_block" },
     { platform: "YouTube", label: "YouTube", url: "https://www.youtube.com/@ItsNikhilTech", handle: "@ItsNikhilTech", color: "#FF0000", minecraftBlock: "tnt" },
     { platform: "Email", label: "Email", url: "mailto:nikhilbhadauriya2500@gmail.com", handle: "nikhilbhadauriya2500@gmail.com", color: "#06B6D4", minecraftBlock: "diamond_block" }
@@ -401,7 +409,7 @@ export const PORTFOLIO_DATA = {
       id: "linkedin-articles",
       title: "Engineering Articles & Architecture Breakdowns",
       platform: "LinkedIn",
-      url: "https://www.linkedin.com/in/nikhil-bhadauriya-308414321",
+      url: "https://www.linkedin.com/in/nikhilbhadauriya",
       tag: "Professional Posts",
       description: "Deep-dives into relational schema design, MERN performance optimization, and full-stack software practices."
     },

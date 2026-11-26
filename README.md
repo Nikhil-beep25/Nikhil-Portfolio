@@ -20,7 +20,7 @@
 
 **"Exploring Ideas. Building Impact. One Block at a Time."**
 
-[🎮 Launch Live Portfolio](https://nikhilbhadauriya-portfolio.vercel.app) • [💼 LinkedIn](https://www.linkedin.com/in/nikhil-bhadauriya-308414321) • [📺 YouTube](https://www.youtube.com/@ItsNikhilTech) • [📸 Instagram](https://www.instagram.com/itsnikhil_tech) • [📬 Contact Nikhil](mailto:nikhilbhadauriya2500@gmail.com)
+[🎮 Launch Live Portfolio](https://nikhilbhadauriya-portfolio.vercel.app) • [💼 LinkedIn](https://www.linkedin.com/in/nikhilbhadauriya) • [📺 YouTube](https://www.youtube.com/@ItsNikhilTech) • [📸 Instagram](https://www.instagram.com/itsnikhil_tech) • [📬 Contact Nikhil](mailto:nikhilbhadauriya2500@gmail.com)
 
 ---
 
@@ -56,18 +56,18 @@ This project transforms the traditional developer portfolio into an interactive,
 ### 4. 🔨 Interactive 3x3 Tech Crafting Bench (Skills)
 - A fully functional **3x3 Crafting Table** grid!
 - Click and combine tech ingredients in the crafting matrix to discover real projects and capabilities:
-  - `React` + `TypeScript` + `PostgreSQL` ➔ **NagrikSetu** (Civic Services Gateway)
-  - `React` + `Node.js` + `PostgreSQL` ➔ **VidyaSanchar ERP** (Institutional Management)
-  - `React` + `Node.js` + `MongoDB` ➔ **CarVerse** (Vehicle Fleet Reservation)
-  - `Python` + `Gemini API` + `FastAPI` ➔ **GenAI Intelligence Engine**
+  - `React` + `Vite` + `Google Gemini AI` ➔ **NagrikSetu** (AI Grievance Triage & Service Navigator)
+  - `React` + `TypeScript` + `PostgreSQL` ➔ **VidyaSanchar ERP** (Student Management System ERP)
+  - `React` + `Node.js` + `MongoDB` ➔ **CarVerse** (Car Rental Management System)
+  - `Python` + `Google Gemini AI` + `Prompt Engineering` ➔ **GenAI Intelligence Engine**
   - `React` + `Tailwind CSS` + `TypeScript` ➔ **Minecraft Portfolio**
 - Authentic item pickup, slot placement, and crafting sound effects.
 
 ### 5. 🏆 Advancements & Quest Timeline
 - Modeled after the classic Minecraft Advancement tree (`Challenge`, `Goal`, and `Regular` ribbons).
 - Tracks professional milestones:
-  - ⚔️ **MERN Full Stack Apprenticeship** @ DUCAT India
-  - 🍎 **Full Stack Developer Trainee (Python & GenAI)** @ S O Infotech
+  - ⚔️ **Software Trainee – MERN Full Stack** @ Ducat India
+  - 🍎 **Python Full Stack Trainee** @ SO Infotech (P) Ltd.
   - 🎓 **Bachelor of Computer Applications (BCA)** @ Dr. Bhimrao Ambedkar University (DBRAU)
 
 ### 6. ⚔️ Hotbar HUD & XP Leveling Engine
@@ -239,25 +239,25 @@ This runs TypeScript checks (`tsc -b`) and produces an optimized production bund
 
 | Project | Tagline | Tech Stack | Rarity | Live Demo |
 |:---|:---|:---|:---:|:---:|
-| **NagrikSetu** | Civic Services & Citizen Tech Gateway | React, TypeScript, Node.js, Express, PostgreSQL, Tailwind | 🟡 `Legendary` | [Demo](https://nagriksetuai.vercel.app/) |
-| **VidyaSanchar ERP** | School Management Institutional ERP | React, Node.js, PostgreSQL, Prisma ORM, Docker | 🟣 `Epic` | [Demo](https://vidya-sanchar.vercel.app/) |
-| **CarVerse** | Vehicle Fleet Reservation Engine | React, Node.js, Express, MongoDB, Tailwind, Razorpay | 🔵 `Rare` | [Demo](https://carverse-india.vercel.app/) |
+| **NagrikSetu** | AI Citizen Grievance Triage & Service Navigator | React 18, Vite, Node.js, Express, Gemini AI, Tailwind | 🟡 `Legendary` | [Demo](https://nagriksetuai.vercel.app/) |
+| **VidyaSanchar ERP** | Student Management System ERP | React, TypeScript, Node.js, PostgreSQL, Prisma ORM, Docker | 🟣 `Epic` | [Demo](https://vidya-sanchar.vercel.app/) |
+| **CarVerse** | Car Rental Management System | React, Vite, Node.js, Express, MongoDB Atlas, JWT | 🔵 `Rare` | [Demo](https://carverse-india.vercel.app/) |
 | **Minecraft World** | Gamified Developer Portfolio | React 19, Three.js, TypeScript, Web Audio, Framer Motion | 🟣 `Epic` | [Demo](https://nikhilbhadauriya-portfolio.vercel.app) |
 
 ---
 
 ## 👨‍💻 About Nikhil Bhadauriya
 
-- **Role**: Full-Stack Engineer & AI Builder
+- **Role**: Full-Stack Developer & AI Builder
 - **Education**: Bachelor of Computer Applications (BCA), Dr. Bhimrao Ambedkar University (2024–2027)
-- **Location**: Noida, Uttar Pradesh, India
-- **Core Stacks**: TypeScript, Python, React, Next.js, Node.js, Express, PostgreSQL, Prisma, MongoDB, Tailwind CSS
-- **Interests**: Generative AI, System Architecture, Civic Technology, Developer Content Creation
+- **Location**: Agra, Uttar Pradesh, India (Open to Relocation)
+- **Core Stacks**: Python, TypeScript, JavaScript, React, Next.js, Node.js, Express, Flask, PostgreSQL, Prisma, MongoDB, Tailwind CSS, Google Gemini AI, Docker
+- **Interests**: Generative AI, Agentic Workflows, Civic Technology, Developer Content Creation
 
 ### 🌐 Connect with Nikhil
 - **Portfolio**: [nikhilbhadauriya-portfolio.vercel.app](https://nikhilbhadauriya-portfolio.vercel.app)
 - **GitHub**: [@Nikhil-beep25](https://github.com/Nikhil-beep25)
-- **LinkedIn**: [Nikhil Bhadauriya](https://www.linkedin.com/in/nikhil-bhadauriya-308414321)
+- **LinkedIn**: [Nikhil Bhadauriya](https://www.linkedin.com/in/nikhilbhadauriya)
 - **YouTube**: [@ItsNikhilTech](https://www.youtube.com/@ItsNikhilTech)
 - **Instagram**: [@itsnikhil_tech](https://www.instagram.com/itsnikhil_tech)
 - **Email**: [nikhilbhadauriya2500@gmail.com](mailto:nikhilbhadauriya2500@gmail.com)
